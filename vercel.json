@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/briefing", "destination": "/briefing/index.html" },
+    { "source": "/favicon.ico", "destination": "/icon.png" }
+  ]
+}
