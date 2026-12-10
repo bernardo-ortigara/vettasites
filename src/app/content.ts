@@ -67,6 +67,10 @@ export const faqs: FaqItem[] = [
     {
         question: "Quanto custa e como funciona o orçamento?",
         answer: "O valor depende do escopo e é fechado antes de começar, sem cobrança por hora e sem mensalidade escondida. Você manda uma mensagem no WhatsApp contando o que precisa e recebe escopo, prazo e valor em até 24h, sem compromisso."
+    },
+    {
+        question: "Vocês atendem só em Caxias do Sul?",
+        answer: "A Vetta Sites é de Caxias do Sul e cria sites para empresas da cidade e de toda a Serra Gaúcha. Como as conversas e aprovações podem ser feitas pelo WhatsApp, também atendemos negócios de outras cidades."
     }
 ];
 

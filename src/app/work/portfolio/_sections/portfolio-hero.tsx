@@ -36,29 +36,32 @@ export default function PortfolioHero() {
       <SiteHeader variant="page" active="/work/portfolio" />
 
       <div className="w-full max-w-360 flex relative z-1 justify-between items-end content-end shrink-0 gap-10 max-desk:flex-col max-desk:justify-start max-desk:items-start max-desk:content-start max-desk:gap-10">
-        <div className="flex relative flex-col justify-start items-start content-start shrink-0">
+        {/* "Nossos Projetos" inteiro é o H1 (antes só "Nossos" era) */}
+        <h1 className="flex relative flex-col justify-start items-start content-start shrink-0">
           <Appear
             className="flex relative justify-start items-start content-start shrink-0 gap-1.5"
             initial={{ opacity: 0.001, y: 20 }}
             transition={{ type: "tween", duration: 0.6, delay: 0.2, ease: EASE_UI }}
           >
-            <h1 className="block text-bone font-display text-[6.25rem] font-bold leading-[6.25rem] tracking-[-0.05em] whitespace-pre text-nowrap max-desk:text-[4rem] max-desk:leading-16 max-desk:tracking-[-0.045em] max-tab:text-[3rem] max-tab:leading-12">
+            <span className="block text-bone font-display text-[6.25rem] font-bold leading-[6.25rem] tracking-[-0.05em] whitespace-pre text-nowrap max-desk:text-[4rem] max-desk:leading-16 max-desk:tracking-[-0.045em] max-tab:text-[3rem] max-tab:leading-12">
               Nossos
-            </h1>
-            <p className="block text-bone font-display text-base font-bold leading-[20.2px] tracking-[-0.03em] whitespace-pre text-nowrap">
+            </span>
+            {" "}
+            <span aria-hidden="true" className="block text-bone font-display text-base font-bold leading-[20.2px] tracking-[-0.03em] whitespace-pre text-nowrap">
               ({String(clientProjects.length).padStart(2, "0")})
-            </p>
+            </span>
           </Appear>
+          {" "}
           <Appear
             className="flex relative flex-col justify-start shrink-0 whitespace-pre text-nowrap"
             initial={{ opacity: 0.001, y: 20 }}
             transition={{ type: "tween", duration: 0.6, delay: 0.3, ease: EASE_UI }}
           >
-            <p className="block text-bone font-display text-[6.25rem] font-bold leading-[6.25rem] tracking-[-0.05em] max-desk:text-[4rem] max-desk:leading-16 max-desk:tracking-[-0.045em] max-tab:text-[3rem] max-tab:leading-12">
+            <span className="block text-bone font-display text-[6.25rem] font-bold leading-[6.25rem] tracking-[-0.05em] max-desk:text-[4rem] max-desk:leading-16 max-desk:tracking-[-0.045em] max-tab:text-[3rem] max-tab:leading-12">
               Projetos
-            </p>
+            </span>
           </Appear>
-        </div>
+        </h1>
 
         <Appear
           className="w-[12.5625rem] flex relative desk:w-[16.0625rem] desk:pl-14 flex-col justify-start shrink-0 whitespace-pre-wrap [word-break:break-word] [overflow-wrap:break-word] max-desk:w-full max-desk:max-w-75"

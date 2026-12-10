@@ -45,38 +45,39 @@ export default function HeroSection({ navLink2Data = NavLink2_data } = {}) {
       <SiteHeader variant="home" active="/" navLinks={navLink2Data} />
       <div className="w-full h-17.5 block relative shrink-0 overflow-clip desk:hidden" />
       <div className="w-[249.1px] h-[8.2375rem] flex relative z-1 min-w-0 max-w-360 flex-col justify-center items-start content-start shrink-0 gap-10 max-desk:h-auto max-desk:gap-5 max-desk:mt-auto max-desk:mb-6 max-tab:w-full tab:max-desk:w-180 desk:col-span-3 desk:row-start-2 desk:self-center">
-        <div className="w-[249.1px] flex relative flex-col justify-center items-start content-start self-stretch shrink-0 max-tab:w-full max-desk:[align-self:initial] tab:max-desk:w-180">
+        {/* H1 da página: a frase da esquerda, com a cidade, para o Google entender o que é o site e onde atende */}
+        <h1 className="w-[249.1px] flex relative flex-col justify-center items-start content-start self-stretch shrink-0 max-tab:w-full max-desk:[align-self:initial] tab:max-desk:w-180">
           <Appear
             className="w-full max-w-75 flex relative flex-col justify-start shrink-0 whitespace-pre-wrap [word-break:break-word] [overflow-wrap:break-word]"
             initial={{ opacity: 0.001, y: 10 }}
             transition={{ type: "tween", duration: 0.5, delay: 0.4, ease: EASE_UI }}
           >
-            <p className="block text-bone font-display text-base font-bold leading-[20.2px] tracking-[-0.03em] max-desk:text-sm max-desk:leading-[17.7px]">
-              {"Sites que vendem, "}
-            </p>
+            <span className="block text-bone font-display text-base font-bold leading-[20.2px] tracking-[-0.03em] max-desk:text-sm max-desk:leading-[17.7px]">
+              {"Sites personalizados em "}
+            </span>
           </Appear>
           <Appear
             className="w-full max-w-75 flex relative flex-col justify-start shrink-0 whitespace-pre-wrap [word-break:break-word] [overflow-wrap:break-word]"
             initial={{ opacity: 0.001, y: 10 }}
             transition={{ type: "tween", duration: 0.5, delay: 0.6, ease: EASE_UI }}
           >
-            <p className="block text-bone font-display text-base font-bold leading-[20.2px] tracking-[-0.03em] max-desk:text-sm max-desk:leading-[17.7px]">
-              {"para o seu negócio "}
-              <span className="inline text-bone-soft">
-                {"chegar "}
-              </span>
-            </p>
+            <span className="block text-bone font-display text-base font-bold leading-[20.2px] tracking-[-0.03em] max-desk:text-sm max-desk:leading-[17.7px]">
+              {"Caxias do Sul, para o seu "}
+            </span>
           </Appear>
           <Appear
             className="w-full max-w-75 flex relative flex-col justify-start shrink-0 whitespace-pre-wrap [word-break:break-word] [overflow-wrap:break-word]"
             initial={{ opacity: 0.001, y: 10 }}
             transition={{ type: "tween", duration: 0.5, delay: 0.8, ease: EASE_UI }}
           >
-            <p className="block text-bone-soft font-display text-base font-bold leading-[20.2px] tracking-[-0.03em] max-desk:text-sm max-desk:leading-[17.7px]">
-              ao topo.
-            </p>
+            <span className="block text-bone font-display text-base font-bold leading-[20.2px] tracking-[-0.03em] max-desk:text-sm max-desk:leading-[17.7px]">
+              {"negócio "}
+              <span className="inline text-bone-soft">
+                {"chegar ao topo."}
+              </span>
+            </span>
           </Appear>
-        </div>
+        </h1>
         <Appear
           className="block relative shrink-0"
           initial={{ opacity: 0.001 }}
@@ -131,17 +132,17 @@ export default function HeroSection({ navLink2Data = NavLink2_data } = {}) {
               decoding="async"
             />
             <div className="w-full block relative shrink-0 aspect-[614/191] desk:w-auto desk:grow desk:basis-0 desk:min-w-0">
-              <h1 className="h-full block absolute top-0 inset-x-0">
+              <div className="h-full block absolute top-0 inset-x-0">
                 <img
                   className="w-full h-full block object-contain object-bottom"
-                  alt="Vetta Sites — criação de sites profissionais"
+                  alt="Vetta Sites"
                   src="/assets/media/logo/vetta-palavra-bone.svg"
                   width="614"
                   height="191"
                   fetchPriority="high"
                   decoding="async"
                 />
-              </h1>
+              </div>
             </div>
           </Appear>
         </div>

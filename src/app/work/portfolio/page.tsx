@@ -6,7 +6,7 @@ import LetWorkTogetherSection from "../../sections/let-work-together-section";
 
 const TITULO = "Portfólio de sites";
 const DESCRICAO =
-  "Sites feitos pela Vetta para Empório Abbraccio, ACC, Casagrande e Crespim — clique em cada projeto para ver o site no ar.";
+  "Sites criados pela Vetta Sites, de Caxias do Sul, para Empório Abbraccio, ACC, Casagrande e Crespim. Clique em cada projeto para ver o site no ar.";
 
 export const metadata: Metadata = {
   title: TITULO,

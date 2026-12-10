@@ -3,9 +3,9 @@ import GetInTouchSection from "./_sections/get-in-touch-section";
 import FrequentlyAskedQuestionsSection from "../sections/frequently-asked-questions-section";
 import LetWorkTogetherSection from "../sections/let-work-together-section";
 
-const TITULO = "Contato e orçamento";
+const TITULO = "Orçamento de site em Caxias do Sul";
 const DESCRICAO =
-  "Conte o que o seu negócio precisa e receba escopo, prazo e valor em até 24 horas. O contato vai direto para o WhatsApp da Vetta Sites.";
+  "Peça o orçamento do seu site em Caxias do Sul: conte o que o seu negócio precisa e receba escopo, prazo e valor em até 24 horas, direto no WhatsApp da Vetta Sites.";
 
 export const metadata: Metadata = {
   title: TITULO,

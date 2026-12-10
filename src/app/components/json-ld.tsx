@@ -28,7 +28,11 @@ export default function JsonLd() {
     image: `${base}/assets/media/images/og.jpg`,
     telephone: telefone,
     parentOrganization: { "@id": `${base}/#organizacao` },
-    areaServed: { "@type": "Country", name: "Brasil" },
+    areaServed: [
+      { "@type": "City", name: "Caxias do Sul" },
+      { "@type": "AdministrativeArea", name: "Serra Gaúcha" },
+      { "@type": "State", name: "Rio Grande do Sul" }
+    ],
     address: VETTA.cidade
       ? {
           "@type": "PostalAddress",
@@ -38,6 +42,16 @@ export default function JsonLd() {
         }
       : undefined,
     knowsAbout: ["Criação de sites", "Landing pages", "Lojas virtuais", "SEO", "Performance web"]
+  };
+
+  // Nome do site que o Google mostra acima do link nos resultados
+  const site = {
+    "@type": "WebSite",
+    "@id": `${base}/#site`,
+    name: VETTA.nome,
+    url: base,
+    inLanguage: "pt-BR",
+    publisher: { "@id": `${base}/#organizacao` }
   };
 
   const faq = {
@@ -50,7 +64,7 @@ export default function JsonLd() {
     }))
   };
 
-  const grafo = { "@context": "https://schema.org", "@graph": [organizacao, servico, faq] };
+  const grafo = { "@context": "https://schema.org", "@graph": [site, organizacao, servico, faq] };
 
   return (
     <script

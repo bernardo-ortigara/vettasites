@@ -22,14 +22,18 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_ORIGIN),
-  // Aba do navegador mostra só a marca, em todas as páginas
+  // Título que o Google mostra: marca + o que a Vetta faz e onde. Páginas internas viram "Página | Vetta Sites"
   title: {
-    default: "Vetta Sites",
-    template: "Vetta Sites"
+    default: "Vetta Sites | Criação de sites em Caxias do Sul",
+    template: "%s | Vetta Sites"
   },
   description: VETTA.descricao,
   applicationName: VETTA.nome,
   keywords: [
+    "criação de sites em Caxias do Sul",
+    "sites personalizados Caxias do Sul",
+    "agência de sites Caxias do Sul",
+    "criação de sites Serra Gaúcha",
     "criação de sites",
     "desenvolvimento de sites",
     "site institucional",

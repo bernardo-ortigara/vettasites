@@ -5,7 +5,7 @@ import StaggeredText, { type ResponsiveFont } from "../components/staggered-text
 import OverlapCurtain from "../components/overlap-curtain";
 
 const HEADING =
-  "Criamos sites que transformam visitas em clientes: estratégia, design e performance para levar o seu negócio ao ponto mais alto do mercado®.";
+  "De Caxias do Sul, criamos sites que transformam visitas em clientes: estratégia, design e performance para levar o seu negócio ao ponto mais alto do mercado®.";
 
 const HEADING_FONT: ResponsiveFont = {
   base: {
